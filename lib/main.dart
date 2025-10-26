@@ -32,7 +32,7 @@ class MyHome extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Kotak 1 - dengan gradient
+            // Kotak 1 - Gradient
             Container(
               width: 150,
               height: 100,
@@ -42,10 +42,7 @@ class MyHome extends StatelessWidget {
                 gradient: const LinearGradient(
                   begin: Alignment.topRight,
                   end: Alignment.bottomLeft,
-                  colors: [
-                    Colors.blue,
-                    Colors.purple,
-                  ],
+                  colors: [Color.fromARGB(255, 33, 243, 138), Color.fromARGB(255, 48, 22, 53)],
                 ),
                 borderRadius: BorderRadius.circular(10.0),
               ),
@@ -58,7 +55,7 @@ class MyHome extends StatelessWidget {
               ),
             ),
 
-            // Kotak 2 - agak miring
+            // Kotak 2 - Miring
             Transform.rotate(
               angle: -math.pi / 18, // sekitar -10 derajat
               child: Container(
@@ -78,6 +75,28 @@ class MyHome extends StatelessWidget {
                     textAlign: TextAlign.center,
                   ),
                 ),
+              ),
+            ),
+
+            // Kotak 3 - Dengan Foto
+            Container(
+              width: 150,
+              height: 100,
+              margin: const EdgeInsets.only(top: 30, left: 20),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(10.0),
+                image: const DecorationImage(
+                  image: AssetImage('assets/images/Gemini_Generated_Image_bkd0q9bkd0q9bkd0.png'), // pastikan nama file benar
+                  fit: BoxFit.cover,
+                ),
+              ),
+              child: Container(
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(10.0),
+                  color: Colors.black45, // lapisan transparan
+                ),
+  
               ),
             ),
           ],
